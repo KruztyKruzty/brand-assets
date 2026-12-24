@@ -12,6 +12,7 @@ Logos, colours, fonts and social images for Kruzty. The live version of this gui
 | `Colors` | `palette.json` and `tokens.css` (the brand colours as CSS variables) |
 | `Fonts` | Lexend, the only typeface we use (SIL Open Font License, see `OFL.txt`) |
 | `Social` | Link-preview (Open Graph), YouTube and Facebook covers in three styles. The `-no-button` files have no store button |
+| `Website` | `seo.jpg` (the default link-preview image) and `logo-email.png` (the logo used in our emails) |
 
 PSD files are the editable sources. Open them in Photoshop or Photopea to export a custom size.
 
