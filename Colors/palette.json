@@ -1,34 +1,11 @@
 {
   "name": "Kruzty",
-  "note": "Blue is the anchor. No purple. Text on a bright colour is always dark ink (#1B1B1B), except on blue where it is white.",
-  "brand": {
-    "blue": { "hex": "#448AFF", "use": "Logo, links, highlights" },
-    "blue-button": { "hex": "#2F6FE0", "edge": "#1D4FB8", "use": "Buttons (the edge is the hard bottom line)" }
-  },
-  "accents": {
-    "mint": { "hex": "#1FCF9A", "edge": "#0F9E75", "on": "#06281D" },
-    "amber": { "hex": "#FFB020", "edge": "#C9820A", "on": "#3A2400" },
-    "pink": { "hex": "#FF6FAE", "edge": "#C94B86", "on": "#3A0A20" },
-    "cyan": { "hex": "#2FC4FF", "edge": "#0A8FC4", "on": "#04283A" },
-    "coral": { "hex": "#FF7A59", "edge": "#D1583A", "on": "#3A1005" }
-  },
-  "light": {
-    "page": "#F0F2F5",
-    "card": "#FFFFFF",
-    "field": "#F3F5F9",
-    "track": "#E9EDF4",
-    "line": "#DFE5EE",
-    "text": "#343434",
-    "muted": "#7D7D7D"
-  },
-  "dark": {
-    "page": "#161616",
-    "card": "#1D1D1D",
-    "field": "#262626",
-    "track": "#262626",
-    "line": "#333333",
-    "text": "#FFFFFF",
-    "muted": "#ADB5BD"
-  },
-  "ink": "#1B1B1B"
+  "colors": {
+    "blue": "#448AFF",
+    "mint": "#1FCF9A",
+    "amber": "#FFB020",
+    "pink": "#FF6FAE",
+    "cyan": "#2FC4FF",
+    "coral": "#FF7A59"
+  }
 }
