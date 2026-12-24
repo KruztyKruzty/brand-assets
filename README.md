@@ -8,7 +8,7 @@ Logos, colours, fonts and social images for Kruzty. The live version of this gui
 |---|---|
 | `Logos/Full Logo` | Icon and wordmark, 1920 × 550. `logo-white` is for blue and dark backgrounds, `logo-dark` for white ones. SVG, PNG and JPG (the PSD files are the old logo, see below) |
 | `Logos/Full Logo Small` | The same logo at 262 × 75, for headers, nav bars and email footers |
-| `Logos/Icons` | App icon (Android sizes and 512 px) and `favicon.ico` |
+| `Logos/Icons` | `app-icon-512.png` (the app icon) and `favicon.ico` |
 | `Colors` | `palette.json` and `tokens.css` (the brand colours as CSS variables) |
 | `Fonts` | Lexend, the only typeface we use (SIL Open Font License, see `OFL.txt`) |
 | `Social` | Link-preview (Open Graph), YouTube and Facebook covers in three styles. The `-no-button` files have no store button |
