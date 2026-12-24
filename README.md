@@ -6,7 +6,7 @@ Logos, colours, fonts and social images for Kruzty. The live version of this gui
 
 | Folder | What |
 |---|---|
-| `Logos/Full Logo` | Icon and wordmark, 1920 × 550. `logo-white` is for blue and dark backgrounds, `logo-dark` for white ones. SVG, PNG, JPG and PSD |
+| `Logos/Full Logo` | Icon and wordmark, 1920 × 550. `logo-white` is for blue and dark backgrounds, `logo-dark` for white ones. SVG, PNG and JPG (the PSD files are the old logo, see below) |
 | `Logos/Full Logo Small` | The same logo at 262 × 75, for headers, nav bars and email footers |
 | `Logos/Icons` | App icon (Android sizes and 512 px) and `favicon.ico` |
 | `Colors` | `palette.json` and `tokens.css` (the brand colours as CSS variables) |
@@ -14,7 +14,7 @@ Logos, colours, fonts and social images for Kruzty. The live version of this gui
 | `Social` | Link-preview (Open Graph), YouTube and Facebook covers in three styles. The `-no-button` files have no store button |
 | `Website` | `seo.jpg` (the default link-preview image) and `logo-email.png` (the logo used in our emails) |
 
-PSD files are the editable sources. Open them in Photoshop or Photopea to export a custom size.
+The wordmark is Lexend Medium, drawn as outlines, so the SVG files need no font installed. The SVG is the source: open it in any vector editor to export a custom size. The `.psd` files still hold the previous wordmark and are kept only for reference.
 
 ## Colour
 
@@ -29,7 +29,7 @@ PSD files are the editable sources. Open them in Photoshop or Photopea to export
 
 ## Type
 
-Lexend, in weights 400 to 800. Please do not substitute another font.
+Lexend, in weights 400 to 800. The logo wordmark is Lexend Medium. Please do not substitute another font.
 
 ## Logo rules
 
@@ -46,4 +46,4 @@ Lexend, in weights 400 to 800. Please do not substitute another font.
 | `.svg` | Vector, best for the web and print |
 | `.png` | Transparent background |
 | `.jpg` | Solid background |
-| `.psd` | Editable source |
+| `.psd` | Previous logo, reference only |
