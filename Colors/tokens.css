@@ -1,0 +1,30 @@
+/* Kruzty colour tokens. Light values on :root, dark values under .dark-mode. */
+:root {
+  --kruzty-blue: #448aff;
+  --kruzty-button: #2f6fe0;
+  --kruzty-button-edge: #1d4fb8;
+  --kruzty-mint: #1fcf9a;
+  --kruzty-amber: #ffb020;
+  --kruzty-pink: #ff6fae;
+  --kruzty-cyan: #2fc4ff;
+  --kruzty-coral: #ff7a59;
+  --kruzty-ink: #1b1b1b;
+
+  --kruzty-page: #f0f2f5;
+  --kruzty-card: #ffffff;
+  --kruzty-field: #f3f5f9;
+  --kruzty-track: #e9edf4;
+  --kruzty-line: #dfe5ee;
+  --kruzty-text: #343434;
+  --kruzty-muted: #7d7d7d;
+}
+
+.dark-mode {
+  --kruzty-page: #161616;
+  --kruzty-card: #1d1d1d;
+  --kruzty-field: #262626;
+  --kruzty-track: #262626;
+  --kruzty-line: #333333;
+  --kruzty-text: #ffffff;
+  --kruzty-muted: #adb5bd;
+}

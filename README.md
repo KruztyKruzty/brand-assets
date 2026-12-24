@@ -1,50 +1,57 @@
-# Kruzty — Brand Assets
+# Kruzty brand assets
 
-Official logos and brand source files for the Kruzty platform.
+Logos, colours, fonts and social images for Kruzty. The live version of this guide is at https://kruzty.com/brand.
 
----
+## What is in here
 
-## Exported sizes
+| Folder | What |
+|---|---|
+| `Logos/Full Logo` | Icon and wordmark, 1920 × 550. `logo-white` is for blue and dark backgrounds, `logo-dark` for white ones. SVG, PNG, JPG and PSD |
+| `Logos/Full Logo Small` | The same logo at 262 × 75, for headers, nav bars and email footers |
+| `Logos/Icons` | App icon (Android sizes and 512 px) and `favicon.ico` |
+| `Colors` | `palette.json` (every colour) and `tokens.css` (the same as CSS variables) |
+| `Fonts` | Lexend, the only typeface we use (SIL Open Font License, see `OFL.txt`) |
+| `Social` | Link-preview (Open Graph), YouTube and Facebook covers in three styles. The `-no-button` files have no store button |
 
-| Variant | Dimensions | Use |
+PSD files are the editable sources. Open them in Photoshop or Photopea to export a custom size.
+
+## Colour
+
+Blue is the anchor. There is no purple anywhere.
+
+| Name | Hex | Use |
 |---|---|---|
-| `sm` | 262 × 75 px | App headers, nav bars, email footers |
-| `lg` | 1920 × 550 px | Hero banners, splash screens, press kit |
+| Blue | `#448AFF` | Logo, links, highlights |
+| Button blue | `#2F6FE0` (edge `#1D4FB8`) | Buttons, with a hard bottom edge |
+| Mint | `#1FCF9A` | Success, active |
+| Amber | `#FFB020` | Pro, warnings, the sticker word |
+| Pink | `#FF6FAE` | Fun accents |
+| Cyan | `#2FC4FF` | Info |
+| Coral | `#FF7A59` | Errors, unread |
 
----
+Text on a bright colour is dark ink (`#1B1B1B`). Text on blue is white. Backgrounds: page `#F0F2F5` and card `#FFFFFF` in light, page `#161616` and card `#1D1D1D` in dark.
 
-## Source files
+## Type
 
-PSD source files are included. Open them in Adobe Photoshop (or Photopea) to:
-- Export at any custom resolution
-- Change colour scheme (light / dark variant)
-- Extract individual logo elements (icon only, wordmark only)
+Lexend, in weights 400 to 800. Headings are heavy (800) with slightly tight spacing, body text is regular. Do not substitute another font.
 
----
+## Logo rules
 
-## Usage guidelines
+- Keep the proportions. Do not stretch, skew, rotate or add effects.
+- Leave clear space on every side equal to the height of the "K".
+- Use `logo-white` on blue, dark or photo backgrounds and `logo-dark` on white or light backgrounds.
+- Do not recolour the logo. Do not place it on busy photos without a solid backdrop.
+- Do not use the icon in a shape other than its own rounded square.
 
-- Maintain the logo's aspect ratio — do not stretch or skew.
-- Preserve clear space equal to the height of the "K" letterform on all sides.
-- Do not recolour without opening the PSD and updating the colour layer.
-- Approved colours: **primary** `#FFFFFF` on dark backgrounds, **primary dark** (see PSD) on light backgrounds.
+## Voice
 
----
+Friendly, short and direct. Say what a thing does ("Make your device alive"), not how it works. No hype words, no emoji in the product.
 
-## File formats
+## Files
 
 | Extension | Description |
 |---|---|
-| `.psd` | Editable source (Photoshop) |
-| `.png` | Transparent background export |
-| `.jpg` | Solid background export |
-
----
-
-## Adding new assets
-
-Export from the PSD at the required size and name the file using the convention:
-```
-kruzty-logo-<variant>-<size>.png
-```
-e.g. `kruzty-logo-dark-sm.png`
+| `.svg` | Vector, best for the web and print |
+| `.png` | Transparent background |
+| `.jpg` | Solid background |
+| `.psd` | Editable source |
