@@ -12,7 +12,7 @@ Logos, colours, fonts and social images for Kruzty. The live version of this gui
 | `Colors` | `palette.json` and `tokens.css` (the brand colours as CSS variables) |
 | `Fonts` | Lexend, the only typeface we use (SIL Open Font License, see `OFL.txt`) |
 | `Social` | Link-preview (Open Graph), YouTube and Facebook covers in three styles, plus the Google Play developer page header (4096 x 2304). The `-no-button` files have no store button |
-| `Website` | `seo.jpg` (the default link-preview image) and `logo-email.png` (the logo used in our emails) |
+| `Website` | `seo.jpg` and `seo-2.png` (link-preview images) and `logo-email.png` (the logo used in our emails) |
 
 The wordmark is Lexend Medium, drawn as outlines, so the SVG files need no font installed. The SVG is the source: open it in any vector editor to export a custom size. The `.psd` files still hold the previous wordmark and are kept only for reference.
 
